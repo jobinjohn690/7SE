@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>7-Strings Esports</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #0b0b0b;
+    color: #fff;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+    background: #000;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: red;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #ccc;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: red;
+}
+
+/* HERO SECTION */
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.9)),
+                url('/Users/jobinjohn/Downloads/WhatsApp Image 2026-04-23 at 22.36.28.jpeg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 60px;
+    font-weight: 700;
+}
+
+.hero span {
+    color: red;
+}
+
+.hero p {
+    margin: 15px 0;
+    color: #aaa;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background: red;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ff2e2e;
+}
+
+/* TEAM SECTION */
+.team {
+    padding: 60px 80px;
+    text-align: center;
+}
+
+.team h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.team-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #111;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card h3 {
+    margin-top: 15px;
+}
+
+.card p {
+    color: red;
+    font-size: 14px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #000;
+    color: #777;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="logo">7-STRINGS</div>
+    <ul>
+        <li><a href="scrims.html">Scrims</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="team.html">Lead</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div>
+        <h1>JOIN THE NEXT GENERATION OF <span>ESPORTS</span></h1>
+        <p>Competitive • Skilled • United</p>
+        <a href="reg.html" class="btn">Join Now</a>
+    </div>
+</section>
+
+<!-- TEAM -->
+<section class="team">
+    <h2>Managers</h2>
+
+    <div class="team-container">
+        <div class="card">
+            <img src="https://via.placeholder.com/250" alt="">
+            <h3>Jobin John</h3>
+            <p>Founder & Leader</p>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250" alt="">
+            <h3>Anandhu</h3>
+            <p>Co-Founder & Team Manager</p>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250" alt="">
+            <h3>Sharoon</h3>
+            <p>Content & Media</p>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>©️ 2026 7-Strings Esports. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

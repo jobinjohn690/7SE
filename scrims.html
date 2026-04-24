@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weekly Scrims | 7-Strings</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: black;
+  color: white;
+}
+
+/* HERO / BACKGROUND */
+.hero {
+  min-height: 100vh;
+  background: url('/Users/jobinjohn/Downloads/WhatsApp Image 2026-04-23 at 22.36.28.jpeg') no-repeat center/cover;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.75);
+}
+
+/* CONTENT BOX */
+.container {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  width: 90%;
+  max-width: 500px;
+  padding: 40px;
+  background: rgba(0,0,0,0.6);
+  border-radius: 10px;
+  border: 1px solid rgba(255,0,0,0.3);
+  backdrop-filter: blur(10px);
+}
+
+/* TITLE */
+.container h1 {
+  font-size: 2.5rem;
+}
+
+.container span {
+  color: red;
+}
+
+.container p {
+  margin: 10px 0 30px;
+  opacity: 0.8;
+}
+
+/* FORM */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input, select {
+  padding: 12px;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  background: #111;
+  color: white;
+}
+
+input::placeholder {
+  color: #aaa;
+}
+
+/* BUTTON */
+button {
+  padding: 12px;
+  background: red;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #cc0000;
+  box-shadow: 0 0 15px red;
+}
+
+/* FOOTER */
+.footer {
+  position: absolute;
+  bottom: 10px;
+  width: 100%;
+  text-align: center;
+  font-size: 0.8rem;
+  opacity: 0.6;
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+
+  <div class="container">
+    <h1>Weekly <span>Scrims</span></h1>
+    <p>Practice. Improve. Dominate.</p>
+
+    <form>
+      <input type="text" placeholder="Team Name" required>
+      <input type="text" placeholder="IGL Name" required>
+      <input type="text" placeholder="Mobile Number" required>
+
+      <select required>
+        <option value="">Select Game</option>
+        <option>BGMI</option>
+        <option>Valorant</option>
+        <option>CODM</option>
+      </select>
+
+      <button type="submit">Register Now</button>
+    </form>
+  </div>
+
+  <div class="footer">
+    © 2026 7-Strings Esports
+  </div>
+
+</section>
+
+</body>
+</html>
